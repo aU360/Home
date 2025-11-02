@@ -1,2 +1,2 @@
 # Home
-Home
+Example Home Text
